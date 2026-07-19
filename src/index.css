@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom styles for Elegant Dark Theme */
+.glass-panel {
+  background-color: #101012;
+  border: 1px solid #27272A;
+}
+
+.card-panel {
+  background-color: #161618;
+  border: 1px solid #27272A;
+}
+
+.premium-glow {
+  box-shadow: 0 0 25px rgba(37, 99, 235, 0.2);
+}
+
+.glow-text {
+  text-shadow: 0 0 8px rgba(37, 99, 235, 0.4);
+}
+
+/* RTL Scrollbar styled elegantly */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0B;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "AI Media Studio",
+  "description": "المنصة الذكية المتكاملة لصناعة الروبورطاج وتحسين جودة الفيديوهات والصور وتصفية المحتوى المسيء مباشرة مع فوترة متكاملة ودعم للحساب البريدي CCP لوحة تحكم كاملة للمشرف",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
